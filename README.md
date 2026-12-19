@@ -1,19 +1,23 @@
-# AI/ML | Generative AI | Data Science
+# AI/ML Engineering | Generative AI | Data Science
 
-I build applied machine learning and generative AI projects, from document-grounded RAG systems to ML APIs and cloud infrastructure. I am targeting opportunities in AI/ML engineering, machine learning engineering, generative AI, and data science.
+I am a B.Tech CSE (AI & ML) student building practical machine learning and generative AI applications. My project work spans retrieval-augmented generation, local LLMs, fine-tuning, model serving, and predictive ML.
 
-## Selected projects
+## Featured projects
 
-- [Mini RAG](https://github.com/0-Aman/mini-rag) - Document Q&A with FastAPI, Gemini embeddings, Qdrant retrieval, Cohere reranking, and inline citations.
-- [Placement Prediction & Interview Analysis](https://github.com/0-Aman/Placement-Prediction-Interview-Analysis) - An end-to-end ML demo with synthetic data, model training/evaluation, FastAPI inference, a Streamlit dashboard, and heuristic OpenCV signals.
-- [Expert Vaidya Medical AI](https://github.com/0-Aman/Expert-Vaidya-Medical-AI) - An offline RAG research/demo project exploring Ayurveda and modern clinical guidelines; not intended for clinical use.
-- [Highly Available AWS Web App](https://github.com/0-Aman/AWS_01) - A CloudFormation lab for a multi-AZ web application using an ALB, EC2 Auto Scaling, private subnets, Systems Manager, and CloudWatch. Local emulator checks are documented; a live AWS deployment is not claimed.
-- [AWS VPC Peering Lab](https://github.com/0-Aman/AWS-_VPC-_peering-_lab-_project) - Terraform lab covering VPC peering, routing, bastion access, and connectivity tests.
+- [Expert Vaidya Medical AI](https://github.com/0-Aman/Expert-Vaidya-Medical-AI) - Offline medical AI research/demo using Qwen2.5-7B, QLoRA, FAISS-based RAG, GGUF, and Ollama. Not intended for clinical use.
+- [Mini RAG](https://github.com/0-Aman/mini-rag) - Document Q&A with Gemini embeddings, Qdrant retrieval, Cohere reranking, and inline citations.
+- [Offline AI Study Assistant](https://github.com/0-Aman/-offline-ai-study-assistant) - Local study assistant for PDFs and notes with RAG, ChromaDB, Ollama, summaries, quizzes, and source-grounded answers.
+- [Placement Prediction & Interview Analysis](https://github.com/0-Aman/Placement-Prediction-Interview-Analysis) - ML placement-readiness demo with model training, FastAPI inference, a Streamlit dashboard, and heuristic OpenCV signals.
+- [Highly Available AWS Web App](https://github.com/0-Aman/AWS_01) - CloudFormation lab for a multi-AZ application with an ALB, EC2 Auto Scaling, private subnets, Systems Manager, and CloudWatch. Local emulator checks are documented; a live AWS deployment is not claimed.
 
-## Tools used in my projects
+## Tools used across my projects
 
-Python, FastAPI, scikit-learn, XGBoost, Streamlit, OpenCV, Gemini, Qdrant, Cohere, AWS CloudFormation, and Terraform.
+Python, SQL, PyTorch, scikit-learn, XGBoost, LangChain, Hugging Face, FastAPI, Streamlit, FAISS, ChromaDB, Qdrant, Ollama, and AWS CloudFormation.
 
-## What I am looking for
+## Education
+
+B.Tech in Computer Science and Engineering (Artificial Intelligence & Machine Learning), Jagannath University (expected 2028).
+
+## Career interests
 
 AI/ML Engineer | ML Engineer | Generative AI Engineer | Data Scientist
